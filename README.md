@@ -1,0 +1,1 @@
+Performed manual testing on the SauceDemo web application to evaluate its core functionalities such as login, add to cart, checkout, and logout. Created detailed test plans, test cases, and defect logs to document findings. Identified functional and UI issues, reported bugs, and prepared a final test report. Tools used include Excel, Google Sheets, and browser-based testing.
